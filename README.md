@@ -7,7 +7,7 @@ Show Image Show Image Show Image Show Image
 🔗 Live Demo  ·  [📁http://localhost:8501/]
 
 📸 Preview
-<!-- Add a screenshot here: ![Dashboard Preview](screenshot.png) -->
+<![Dashboard Preview](screenshot.png)>
 ✨ Features
 Feature	Description
 📁 Flexible CSV Upload	Works with any sales CSV — no fixed column names required
